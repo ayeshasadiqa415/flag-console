@@ -2,6 +2,8 @@
 
 A console for turning product features on or off, for everyone or only for the users you choose. Built with React, TypeScript and Redux Toolkit.
 
+**[Open the live demo](https://ayeshasadiqa415.github.io/flag-console/)**
+
 ![A flag with two targeting rules, a user test and a list of unsaved changes](docs/screenshot.png)
 
 ## What it does
